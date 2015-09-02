@@ -1,6 +1,7 @@
 You may wish to use a Solr Server as opposed to running Seqr as a stand-alone application.
 
 ##Install
+Installation is done using the [makefile](https://www.gnu.org/software/make/) located in `seqr/testdata`
 ```bash
 cd testdata
 make
