@@ -30,7 +30,7 @@ Your server will also be accessible via browser at http://localhost:8983/solr/
 To make use of a Solr server, simply pass its url as the `-d` parameter when running Seqr
 (note that the prepending http:// is **required**):
 ```
-java -jar seqr.jar search test.fasta -d http://localhost:8983/solr/
+java -jar seqr.jar search test.fasta -d http://localhost:8983/solr/sequence
 ```
 ##FAQ
 ```
