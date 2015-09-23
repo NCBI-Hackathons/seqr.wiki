@@ -34,8 +34,7 @@ java -jar seqr.jar search test.fasta -d http://localhost:8983/solr/sequence
 ```
 ##FAQ
 ```
-It's not working
-```
 Please note that version 4.10.4 of solr server is currently the only supported version.
+```
 ##Advantages
 Coming Soon
